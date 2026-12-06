@@ -1,18 +1,19 @@
+# AWS Database Services – Practical Lab
 
-# AWS Database Services
+This section covers practical AWS database services, focusing on Amazon Relational Database Service (RDS), database migration, application integration, and database monitoring.
 
-## Overview
-Practical exercises completed during my AWS re/Start training.
+## Labs Completed
 
-## Learning Objectives
-- Understanding AWS database services
-- Exploring cloud database concepts
-- Learning about database storage and management
-
-## Practical Lab Evidence
-Screenshots and supporting documents demonstrating my practical lab work.
+1. **179 – [JAWS] Activity: Migrate to Amazon RDS**
+   - Used the AWS CLI to configure the environment, create the required components, and provision an Amazon RDS MariaDB database instance. Migrated application data from a café website to Amazon RDS, updated the website to connect to the new database, and monitored the RDS instance.
 
 ## Skills Developed
-- AWS database fundamentals
-- Cloud data storage
-- Database management concepts
+
+- Amazon RDS fundamentals
+- Amazon RDS MariaDB
+- AWS CLI configuration and commands
+- Database instance creation and configuration
+- Application data migration
+- Connecting web applications to Amazon RDS
+- Database monitoring
+- AWS database services and management
